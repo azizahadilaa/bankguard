@@ -1,0 +1,45 @@
+﻿
+=== [1] -- Q1. KPI portofolio
+ n_nasabah default_rate_pct total_limit rata2_limit
+     30000            22.12  5024529680      167484
+
+=== [2] -- Q2. Default rate per band limit kredit
+   limit_band    n default_rate_pct
+   1. < 50 rb 4311            36.07
+ 2. 50-100 rb 7139            26.01
+3. 100-200 rb 7400            20.77
+4. 200-400 rb 9075            15.86
+ 5. >= 400 rb 2075            11.95
+
+=== [3] -- Q3. Default rate per kelompok usia
+age_band     n default_rate_pct
+ 1. < 25  2685            27.19
+2. 25-34 13011            20.30
+3. 35-44  9018            21.86
+4. 45-54  4233            23.93
+5. >= 55  1053            26.69
+
+=== [4] -- Q4. Hubungan keterlambatan bulan terakhir dengan gagal bayar
+ pay_1     n default_rate_pct
+    -2  2759            13.23
+    -1  5686            16.78
+     0 14737            12.81
+     1  3688            33.95
+     2  2667            69.14
+     3   322            75.78
+     4    76            68.42
+     5    26            50.00
+     6    11            54.55
+     7     9            77.78
+     8    19            57.89
+
+=== [5] -- Q5. Kontribusi tiap segmen pendidikan terhadap total gagal bayar (w
+ education     n n_default pct_dari_total_default
+         2 14030      3330                  50.18
+         1 10585      2036                  30.68
+         3  4917      1237                  18.64
+         4   468        33                   0.50
+
+=== [6] -- Q6. Nasabah "watchlist": pernah telat >= 2 bulan dalam 6 bulan tera
+ n_watchlist pct_watchlist
+        8380         27.93
