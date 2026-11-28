@@ -1,0 +1,4 @@
+Model,CV AUC,Test AUC,Gini,KS,PR-AUC
+Logistic Regression,0.759,0.744,0.488,0.383,0.495
+Random Forest,0.787,0.777,0.554,0.426,0.556
+XGBoost,0.788,0.779,0.558,0.428,0.555
